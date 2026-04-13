@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "OfferGali",
+    "slug": "offergali-frontend",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "scheme": "myapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/logo.png"
+    },
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "84900348-0074-43ee-90ef-d121367b72d9"
+      }
+    },
+    "runtimeVersion": "1.0.0",
+    "updates": {
+      "url": "https://u.expo.dev/84900348-0074-43ee-90ef-d121367b72d9"
+    },
+    "owner": "offergali",    
+    "plugins": [
+      "@react-native-google-signin/google-signin",
+      "expo-location"
+    ],
+    "android": {
+      "package": "com.offergali.offergalifrontend",
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyBjUrzMJfqDRc5M7wIo-4uYSrNditAKRxw"
+        }
+      },
+       "googleServicesFile": "./android/app/google-services.json"
+    },
+    "ios": {
+      "config": {
+        "googleMapsApiKey": "AIzaSyBjUrzMJfqDRc5M7wIo-4uYSrNditAKRxw"
+      }
+    }
+  }
+}
